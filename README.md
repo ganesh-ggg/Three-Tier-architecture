@@ -9,3 +9,5 @@
 ##### database tier - Stores and manages persistent data for the application.
 
 # step 2 - vpc and subnets
+
+![](./img/Screenshot%202025-10-07%20155607.png)
