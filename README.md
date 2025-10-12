@@ -37,17 +37,64 @@
 
 ![](./img/Screenshot%202025-10-07%20155936.png)
 
-![](./img/Screenshot%202025-10-07%20155916.png)
 
 
 #### Set up an Auto Scaling Group in public subnets.
 
+
 ![](./img/Screenshot%202025-10-07%20155954.png)
 
+
+
 #### Deploy an Internet-Facing Application Load Balancer to distribute traffic.
+
+#### Dploy an Internal Load Balancer to distribute traffic.
 
 ![](./img/Screenshot%202025-10-07%20160032.png)
 
 ![](./img/Screenshot%202025-10-07%20160014.png)
 
+## Step 4: Application Tier Setup:
 
+#### launch a ec2-instance to get a ami for app tier auto scaling group
+
+#### Connected app servers to Web Tier Load Balancer
+
+#### Set security groups to allow traffic only from Web Tier.
+
+![](./img/Screenshot%202025-10-07%20155954.png)
+
+
+![](./img/Screenshot%202025-10-07%20160014.png)
+
+
+
+
+
+![](./img/Screenshot%202025-10-07%20160032.png)
+
+## Step 5: Database Tier Setup:
+
+launched a rds in private subnet
+
+Enable multi-AZ deployment for high availability 
+
+![](./img/Screenshot%202025-10-07%20155828.png)
+
+
+
+# output : 
+
+
+![](./img/Screenshot%202025-10-07%20160348.png)
+
+
+![](./img/Screenshot%202025-10-07%20160411.png)
+
+![](./img/Screenshot%202025-10-07%20160529.png)
+
+
+# Three-Tier Web Application (Summary):
+
+
+A scalable and secure web application deployed on AWS using a three-tier architecture consisting of Web, Application, and Database layers. It utilizes Elastic Load Balancer and Auto Scaling EC2 instances for high availability and performance, Amazon RDS for reliable database management, and a VPC with public and private subnets to ensure network isolation and security through security groups
