@@ -9,3 +9,8 @@
 ##### database tier - Stores and manages persistent data for the application.
 
 # step 2 - vpc and subnets
+##### created a vpc
+##### created public subnets for internet facing load balancer
+
+##### created private subnets for app tier and database tier
+
